@@ -14,3 +14,4 @@
 - [Museum of California in Oakland](https://museumca.org/friday-nights): often with dancing
 - [Albany Music in the Park](): once per week in September
 - [Jack London Music](): every Friday through August
+- [Concerts in the East Bay Reginal Parks](https://www.ebparks.org/about-us/whats-new/news/park-district-announces-85th-anniversary-special-events-free-park-fridays)
